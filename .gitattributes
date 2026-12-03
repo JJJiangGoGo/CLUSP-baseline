@@ -1,0 +1,2 @@
+# 保留短回放输入的固定字节及其已核验 SHA-256。
+tests/fixtures/seed11117_offered.txt text eol=lf

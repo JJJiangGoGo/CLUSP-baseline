@@ -1,0 +1,8 @@
+dependencies/
+build/
+diagnostics/
+native_runs/
+__pycache__/
+*.log
+*.zip
+source/**/__pycache__/

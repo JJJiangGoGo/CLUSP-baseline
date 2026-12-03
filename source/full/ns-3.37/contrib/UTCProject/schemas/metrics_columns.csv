@@ -1,0 +1,34 @@
+column,unit,description
+scenario,,Unique experiment scenario identifier
+scheduler,,rule dqn_train dqn_inference predictive_rule or predictive_dqn_inference
+seed,,Simulation and DQN random seed
+n_uavs,nodes,UAV terminal count
+offered_throughput_mbps,Mbps,Generated offered system traffic
+effective_throughput_mbps,Mbps,Successfully delivered system traffic
+system_completion_rate_pct,percent,Delivered over generated packets
+sent_delivery_rate_pct,percent,Delivered over transmitted packets
+latency_mean_ms,ms,Mean end-to-end delay
+latency_p95_ms,ms,95th percentile end-to-end delay
+latency_p99_ms,ms,99th percentile end-to-end delay
+latency_max_ms,ms,Maximum end-to-end delay
+latency_over_100ms_packets,packets,Packets exceeding the 100 ms target
+final_pending_packets,packets,Terminal queues pending at simulation end
+downlink_final_pending_packets,packets,Center downlink queue pending at simulation end
+downlink_wait_max_ms,ms,Maximum center downlink queue wait
+resource_utilization_pct,percent,Allocated slots over available slots
+mimo_concurrent_pairs,pairs,Actual successful simultaneous MIMO pairs
+mimo_airtime_saved_us,us,MIMO airtime saved against single-stream accounting
+noma_concurrent_pairs,pairs,Actual successful simultaneous NOMA pairs
+noma_airtime_saved_us,us,NOMA airtime saved against OMA accounting
+command_sent_delivery_rate_pct,percent,Command-task sent-link delivery rate
+high_power_use_ratio_pct,percent,UAVs at High or Max transmit power
+band_switch_count,switches,Total cross-band switches
+wall_clock_s,s,Simulation wall-clock runtime
+dqn_model_load_success,count,Successful model loads
+dqn_model_load_attempts,count,Model load attempts
+dqn_network_decisions,count,Network-based DQN decisions
+dqn_exploration_decisions,count,Epsilon-greedy exploration decisions; must be zero in inference
+dqn_training_steps,count,Gradient updates; must be zero in inference
+dqn_replay_size,transitions,Replay entries; must remain zero in pure inference
+dqn_unsafe_executed_actions,count,Unsafe actions actually applied; must be zero
+dqn_inference_mutation_violations,count,Frozen-inference state mutation violations; must be zero

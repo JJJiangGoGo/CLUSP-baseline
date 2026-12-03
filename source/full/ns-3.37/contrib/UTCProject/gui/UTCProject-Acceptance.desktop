@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=CLUSP 最终验收
+Comment=集中式大规模异构无人机集群通信原型仿真系统
+Exec=/home/abc/ns-allinone-3.37/ns-3.37/contrib/UTCProject/gui/launch_utc_gui.sh
+Icon=applications-engineering
+Terminal=false
+Categories=Development;Science;
+StartupNotify=true

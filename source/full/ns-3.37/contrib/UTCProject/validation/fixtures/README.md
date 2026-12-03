@@ -1,0 +1,1 @@
+`dqn_legacy_smoke_seed12345.model` is generated only by the standalone compatibility-backend smoke test. It verifies serialization and frozen inference behavior. It is not a Spectrum-targeted evaluation model and must not be used as final experiment evidence.
